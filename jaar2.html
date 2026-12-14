@@ -1,73 +1,578 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Raymond Lam jaar 2 projecten inclusief Programmeren5, Programmeren6, TLE1, Programmeren8, Programmeren7 en TLE2.">
+
+    <meta name="description"
+          content="Bekijk de projecten van Raymond Lam uit zijn tweede studiejaar, waaronder full-stack development, mobiele applicaties en kunstmatige intelligentie.">
+
+    <meta name="theme-color" content="#0b1120">
+
     <link rel="stylesheet" href="css/style.css">
-    <title>Raymond Lam - Jaar 2 Projecten</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Raymond Lam | Projecten Jaar 2</title>
 </head>
+
 <body>
     <div id="page" class="fade">
+
+        <!-- Header -->
         <header>
-            <h1>Projecten Jaar 2</h1>
-            <nav>
+            <a href="index.html" class="logo">
+                <img
+                    class="profile-icon"
+                    src="img/Raymond.png"
+                    alt="Raymond Lam"
+                >
+                <h1>Raymond Lam</h1>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Navigatiemenu openen"
+                aria-controls="navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav id="navigation">
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="introductie.html">Introductie</a></li>
-                    <li><a href="projecten.html">Projecten</a></li>
+                    <li>
+                        <a href="index.html">About me</a>
+                    </li>
+                    <li>
+                        <a href="skills.html">Skills</a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="active">
+                            Projects
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#contact">Contact</a>
+                    </li>
                 </ul>
             </nav>
+
+            <div class="social-icons">
+
+                <a
+                    href="https://github.com/RaymondLam18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+            </div>
         </header>
 
         <main>
-            <section class="card">
-                <h2>Projecten in Jaar 2</h2>
-                <p>Hieronder zijn enkele projecten van mijn tweede studiejaar. Klik op een project voor meer details.</p>
 
-                <section id="projects">
-                    <ul>
-                        <li><a href="Project2/Programmeren5.html">Programmeren 5 - Projectdetails</a></li>
-                        <li><a href="Project2/Programmeren6.html">Programmeren 6 - Projectdetails</a></li>
-                        <li><a href="Project2/TLE1.html">TLE 1 - Projectdetails</a></li>
-                        <li><a href="Project2/Programmeren8.html">Programmeren 8 - Projectdetails</a></li>
-                        <li><a href="Project2/Programmeren7.html">Programmeren 7 - Projectdetails</a></li>
-                        <li><a href="Project2/TLE2.html">TLE 2 - Projectdetails</a></li>
-                    </ul>
-                </section>
+            <!-- Back to projects -->
+            <div class="section-container archive-top">
+
+                <a href="projects.html" class="archive-back">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Alle projecten
+                </a>
+
+            </div>
+
+            <!-- Page introduction -->
+            <section class="page-hero archive-hero">
+                <div class="section-container">
+
+                    <span class="eyebrow">
+                        Project archive · 2023 - 2024
+                    </span>
+
+                    <h2>Projecten – <span>Jaar 2</span></h2>
+
+                    <p>
+                        Tijdens mijn tweede studiejaar Creative Media
+                        & Game Technologies heb ik mij verder verdiept
+                        in full-stack web development, mobiele
+                        applicaties en kunstmatige intelligentie.
+                        Hierbij heb ik zowel zelfstandig als in
+                        teamverband verschillende digitale producten
+                        ontwikkeld.
+                    </p>
+
+                </div>
             </section>
 
-            <section class="contact">
-                <p>Neem contact met mij op via:</p>
-                <a href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0">LinkedIn</a>
-                <br>
-                <a href="mailto:raymond_kin_long@hotmail.com">raymond_kin_long@hotmail.com</a>
+            <!-- Year navigation -->
+            <section class="archive-navigation">
+                <div class="section-container">
+
+                    <nav class="year-tabs"
+                         aria-label="Studiejaren">
+
+                        <a href="jaar1.html"
+                           class="year-tab">
+                            Jaar 1
+                        </a>
+
+                        <a href="jaar2.html"
+                           class="year-tab active"
+                           aria-current="page">
+                            Jaar 2
+                        </a>
+
+                        <a href="jaar3.html"
+                           class="year-tab">
+                            Jaar 3
+                        </a>
+
+                        <a href="jaar4.html"
+                           class="year-tab">
+                            Jaar 4
+                        </a>
+
+                    </nav>
+
+                </div>
             </section>
+
+            <!-- Project overview -->
+            <section class="home-section archive-section">
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <span class="eyebrow">Study projects</span>
+
+                        <h2>Mijn projecten</h2>
+
+                        <p>
+                            Een overzicht van mijn programmeerprojecten
+                            en samenwerkingsprojecten uit het tweede
+                            studiejaar.
+                        </p>
+
+                    </div>
+
+                    <div class="archive-grid">
+
+                        <!-- Programmeren 5 -->
+                        <a href="programmeren5.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-film"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren 5
+                                    </span>
+
+                                    <h3>Movie Community – Laravel webapplicatie</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een webapplicatie waarin gebruikers informatie over films kunnen bekijken en hun eigen filmreviews kunnen plaatsen.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Laravel</span>
+                                <span class="skill-tag">PHP</span>
+                                <span class="skill-tag">Web Development</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Programmeren 6 -->
+                        <a href="programmeren6.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-car"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren 6
+                                    </span>
+
+                                    <h3>Car Community – Full-stack webapplicatie</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een full-stack webapplicatie waarmee gebruikers gegevens over auto&#x27;s kunnen toevoegen, bekijken en aanpassen.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Express.js</span>
+                                <span class="skill-tag">MongoDB</span>
+                                <span class="skill-tag">REST API</span>
+                                <span class="skill-tag">HAL</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- TLE 1 -->
+                        <a href="tle1.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-barcode"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        TLE 1 · Teamproject
+                                    </span>
+
+                                    <h3>Voedselproductenscanner – MEE Rotterdam</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een toegankelijke applicatie die mensen met een lichte verstandelijke beperking ondersteunt bij het begrijpen van ingrediënten en allergenen.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Vue.js</span>
+                                <span class="skill-tag">Tailwind CSS</span>
+                                <span class="skill-tag">Accessibility</span>
+                                <span class="skill-tag">UX Design</span>
+                                <span class="skill-tag">Privacy by Design</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Programmeren 8 -->
+                        <a href="programmeren8.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren 8
+                                    </span>
+
+                                    <h3>Artificial Intelligence – Chatbot &amp; Hand Recognition</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een AI-chatbot voor anime-aanbevelingen en een interactieve game die Naruto-handgebaren herkent met behulp van Machine Learning.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">AI</span>
+                                <span class="skill-tag">LangChain</span>
+                                <span class="skill-tag">MediaPipe</span>
+                                <span class="skill-tag">KNN</span>
+                                <span class="skill-tag">Computer Vision</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk projecten</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Programmeren 7 -->
+                        <a href="programmeren7.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren 7
+                                    </span>
+
+                                    <h3>Modelbouw Store Finder – Mobiele applicatie</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een mobiele applicatie voor het vinden van modelbouwwinkels in Nederland, met een interactieve kaart, dark mode en meerdere talen.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">React Native</span>
+                                <span class="skill-tag">AsyncStorage</span>
+                                <span class="skill-tag">Mobile Development</span>
+                                <span class="skill-tag">Maps</span>
+                                <span class="skill-tag">Localization</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- TLE 2 -->
+                        <a href="tle2.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-comments"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        TLE 2 · Teamproject
+                                    </span>
+
+                                    <h3>Quesition – AI-ondersteuning voor scholieren</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een educatieve webapplicatie die leerlingen met behulp van AI-feedback ondersteunt bij het formuleren van betere vragen, zonder direct antwoorden te geven. De vragen kunnen worden gedeeld op het digibord.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Svelte</span>
+                                <span class="skill-tag">Laravel</span>
+                                <span class="skill-tag">Inertia.js</span>
+                                <span class="skill-tag">Responsible AI</span>
+                                <span class="skill-tag">SDG 4</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <!-- Previous / Next year -->
+                    <div class="archive-pagination">
+
+                        <a href="jaar1.html"
+                           class="btn btn-secondary">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Vorig studiejaar
+
+                        </a>
+
+                        <a href="jaar3.html"
+                           class="btn btn-primary">
+
+                            Volgend studiejaar
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </section>
+
         </main>
 
+        <!-- Footer -->
         <footer>
-            <p>&copy; Raymond Lam 2022 - 2025</p>
+            <div class="footer-container">
+
+                <p>
+                    &copy; 2022 -
+                    <span id="current-year">2026</span>
+                    Raymond Lam
+                </p>
+
+                <div class="footer-socials">
+
+                    <a
+                        href="https://github.com/RaymondLam18"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="mailto:raymond_kin_long@hotmail.com"
+                        aria-label="E-mail"
+                    >
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+            </div>
         </footer>
+
     </div>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             const page = document.getElementById("page");
+            const menuToggle = document.getElementById("menu-toggle");
+            const navigation = document.getElementById("navigation");
+            const currentYear = document.getElementById("current-year");
+
             page.classList.add("fade-in");
-            
-            const links = document.querySelectorAll("nav a");
+
+            currentYear.textContent = new Date().getFullYear();
+
+            function closeMenu() {
+                navigation.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars"></i>';
+            }
+
+            menuToggle.addEventListener("click", function () {
+                const isOpen = navigation.classList.toggle("open");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    isOpen
+                        ? "Navigatiemenu sluiten"
+                        : "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fa-solid fa-xmark"></i>'
+                    : '<i class="fa-solid fa-bars"></i>';
+            });
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape") {
+                    closeMenu();
+                }
+            });
+
+            const links = document.querySelectorAll(
+                'a[href$=".html"], a[href*=".html#"]'
+            );
+
             links.forEach(link => {
-                link.addEventListener("click", function(e) {
-                    e.preventDefault();
+                link.addEventListener("click", function (event) {
                     const href = this.getAttribute("href");
+
+                    closeMenu();
+
+                    if (
+                        event.ctrlKey ||
+                        event.metaKey ||
+                        event.shiftKey ||
+                        event.altKey ||
+                        event.button !== 0 ||
+                        this.target === "_blank"
+                    ) {
+                        return;
+                    }
+
+                    if (
+                        window.matchMedia(
+                            "(prefers-reduced-motion: reduce)"
+                        ).matches
+                    ) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
                     page.classList.remove("fade-in");
-                    page.classList.add("fade");
 
                     setTimeout(() => {
                         window.location.href = href;
-                    }, 500); // De tijd moet overeenkomen met de CSS-transitie
+                    }, 300);
                 });
             });
+        });
+
+        window.addEventListener("pageshow", function () {
+            document.getElementById("page").classList.add("fade-in");
         });
     </script>
 </body>

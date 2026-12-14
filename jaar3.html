@@ -1,71 +1,547 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Raymond Lam jaar 3 projecten inclusief Programmeren9 en PLE.">
+
+    <meta name="description"
+          content="Bekijk de projecten, technische verdieping en stage-ervaring van Raymond Lam uit zijn derde studiejaar Creative Media & Game Technologies.">
+
+    <meta name="theme-color" content="#0b1120">
+
     <link rel="stylesheet" href="css/style.css">
-    <title>Raymond Lam - Jaar 3 Projecten</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Raymond Lam | Projecten Jaar 3</title>
 </head>
+
 <body>
     <div id="page" class="fade">
+
+        <!-- Header -->
         <header>
-            <h1>Projecten Jaar 3</h1>
-            <nav>
+            <a href="index.html" class="logo">
+                <img
+                    class="profile-icon"
+                    src="img/Raymond.png"
+                    alt="Raymond Lam"
+                >
+                <h1>Raymond Lam</h1>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Navigatiemenu openen"
+                aria-controls="navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav id="navigation">
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="introductie.html">Introductie</a></li>
-                    <li><a href="projecten.html">Projecten</a></li>
+                    <li>
+                        <a href="index.html">About me</a>
+                    </li>
+                    <li>
+                        <a href="skills.html">Skills</a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="active">
+                            Projects
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#contact">Contact</a>
+                    </li>
                 </ul>
             </nav>
+
+            <div class="social-icons">
+
+                <a
+                    href="https://github.com/RaymondLam18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+            </div>
         </header>
 
         <main>
-            <section class="card">
-                <h2>Projecten in Jaar 3</h2>
-                <p>Hieronder zijn enkele projecten van mijn derde studiejaar. Klik op een project voor meer details.</p>
-                    
-                <section id="projects">
-                    <ul>
-                        <li><a href="Project3/Programmeren9.1.html">Programmeren 9.1 - Projectdetails</a></li>
-                        <li><a href="Project3/Programmeren9.2.html">Programmeren 9.2 - Projectdetails</a></li>
-                        <li><a href="Project3/Programmeren9.3.html">Programmeren 9.3 - Projectdetails</a></li>
-                        <li><a href="#">PLE - [Project nog te uploaden]</a></li>
-                        
-                </section>
+
+            <!-- Back to projects -->
+            <div class="section-container archive-top">
+
+                <a href="projects.html" class="archive-back">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Alle projecten
+                </a>
+
+            </div>
+
+            <!-- Page introduction -->
+            <section class="page-hero archive-hero">
+                <div class="section-container">
+
+                    <span class="eyebrow">
+                        Project archive
+                    </span>
+
+                    <h2>Projecten – <span>Jaar 3</span></h2>
+
+                    <p>
+                        Tijdens mijn derde studiejaar Creative Media
+                        & Game Technologies heb ik mijn technische
+                        vaardigheden verder ontwikkeld. Ik heb gewerkt
+                        aan verschillende programmeeropdrachten,
+                        een persoonlijk leerproject en professionele
+                        werkervaring opgedaan tijdens mijn stage
+                        bij Bond for Web Solutions.
+                    </p>
+
+                </div>
             </section>
-        
-            <section class="contact">
-                <p>Neem contact met mij op via:</p>
-                <a href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0">LinkedIn</a>
-                <br>
-                <a href="mailto:raymond_kin_long@hotmail.com">raymond_kin_long@hotmail.com</a>
+
+            <!-- Year navigation -->
+            <section class="archive-navigation">
+                <div class="section-container">
+
+                    <nav class="year-tabs"
+                         aria-label="Studiejaren">
+
+                        <a href="jaar1.html"
+                           class="year-tab">
+                            Jaar 1
+                        </a>
+
+                        <a href="jaar2.html"
+                           class="year-tab">
+                            Jaar 2
+                        </a>
+
+                        <a href="jaar3.html"
+                           class="year-tab active"
+                           aria-current="page">
+                            Jaar 3
+                        </a>
+
+                        <a href="jaar4.html"
+                           class="year-tab">
+                            Jaar 4
+                        </a>
+
+                    </nav>
+
+                </div>
             </section>
+
+            <!-- Project overview -->
+            <section class="home-section archive-section">
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <span class="eyebrow">
+                            Study & professional projects
+                        </span>
+
+                        <h2>Mijn projecten</h2>
+
+                        <p>
+                            Een overzicht van mijn programmeerprojecten,
+                            persoonlijke ontwikkeling en stage-ervaring.
+                        </p>
+
+                    </div>
+
+                    <div class="archive-grid">
+
+                        <!-- Programmeren 9.1 -->
+                        <a href="programmeren9.1.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-globe"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren
+                                    </span>
+
+                                    <h3>Programmeren 9.1 – Progressive Web App</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een Progressive Web App die projecten ophaalt uit de CMGT Showcase API en deze zowel online als offline beschikbaar maakt.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">PWA</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">REST API</span>
+                                <span class="skill-tag">Offline Support</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Programmeren 9.2 -->
+                        <a href="programmeren9.2.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren
+                                    </span>
+
+                                    <h3>Programmeren 9.2 – AI in Games</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een strategisch schaakachtig spel waarin AI-bestuurde paarden met behulp van het Minimax-algoritme proberen de speler te vangen.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Game AI</span>
+                                <span class="skill-tag">Minimax</span>
+                                <span class="skill-tag">Algorithms</span>
+                                <span class="skill-tag">Game Development</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Programmeren 9.3 -->
+                        <a href="programmeren9.3.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-gamepad"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Programmeren
+                                    </span>
+
+                                    <h3>Programmeren 9.3 – Unity Game Development</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een interactieve voetbalgame voor twee spelers, uitgebreid met een AI-tegenstander, geluidseffecten en visuele effecten.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Unity</span>
+                                <span class="skill-tag">C#</span>
+                                <span class="skill-tag">Game Development</span>
+                                <span class="skill-tag">Game AI</span>
+                                <span class="skill-tag">Sound &amp; Visual Effects</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- PLE - NoteWise -->
+                        <a href="ple.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-music"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        PLE · Personal Learning Experience
+                                    </span>
+
+                                    <h3>NoteWise – AI-ondersteund muziekonderwijs</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een educatieve webapplicatie waarmee beginnende muziekstudenten muziektheorie oefenen door middel van audioanalyse, AI-gegenereerde vragen en interactieve feedback.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Svelte</span>
+                                <span class="skill-tag">Web Audio API</span>
+                                <span class="skill-tag">LM Studio</span>
+                                <span class="skill-tag">Azure OpenAI</span>
+                                <span class="skill-tag">AI</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Internship -->
+                        <a href="stage.html"
+                           class="archive-card archive-card-wide">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Stage · Professionele werkervaring
+                                    </span>
+
+                                    <h3>Bond for Web Solutions – Webdevelopmentstage</h3>
+
+                                    <span class="archive-period">
+                                        September 2025 – februari 2026
+                                    </span>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Professionele werkervaring met het ontwikkelen, verbeteren en testen van websites, interactieve functionaliteiten, formulieren en navigatiemenu’s voor verschillende klanten.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">DNN</span>
+                                <span class="skill-tag">2sxc</span>
+                                <span class="skill-tag">C#</span>
+                                <span class="skill-tag">Razor</span>
+                                <span class="skill-tag">Bootstrap 5</span>
+                                <span class="skill-tag">jQuery</span>
+                                <span class="skill-tag">Mobius Forms</span>
+                                <span class="skill-tag">Testing</span>
+                                <span class="skill-tag">Accessibility</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk mijn stage-ervaring</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <!-- Previous / Next year -->
+                    <div class="archive-pagination">
+
+                        <a href="jaar2.html"
+                           class="btn btn-secondary">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Vorig studiejaar
+
+                        </a>
+
+                        <a href="jaar4.html"
+                           class="btn btn-primary">
+
+                            Volgend studiejaar
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </section>
+
         </main>
 
+        <!-- Footer -->
         <footer>
-            <p>&copy; Raymond Lam 2022 - 2025</p>
+            <div class="footer-container">
+
+                <p>
+                    &copy; 2022 -
+                    <span id="current-year">2026</span>
+                    Raymond Lam
+                </p>
+
+                <div class="footer-socials">
+
+                    <a
+                        href="https://github.com/RaymondLam18"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="mailto:raymond_kin_long@hotmail.com"
+                        aria-label="E-mail"
+                    >
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+            </div>
         </footer>
+
     </div>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             const page = document.getElementById("page");
+            const menuToggle = document.getElementById("menu-toggle");
+            const navigation = document.getElementById("navigation");
+            const currentYear = document.getElementById("current-year");
+
             page.classList.add("fade-in");
-            
-            const links = document.querySelectorAll("nav a");
+
+            currentYear.textContent = new Date().getFullYear();
+
+            function closeMenu() {
+                navigation.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars"></i>';
+            }
+
+            menuToggle.addEventListener("click", function () {
+                const isOpen = navigation.classList.toggle("open");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    isOpen
+                        ? "Navigatiemenu sluiten"
+                        : "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fa-solid fa-xmark"></i>'
+                    : '<i class="fa-solid fa-bars"></i>';
+            });
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape") {
+                    closeMenu();
+                }
+            });
+
+            const links = document.querySelectorAll(
+                'a[href$=".html"], a[href*=".html#"]'
+            );
+
             links.forEach(link => {
-                link.addEventListener("click", function(e) {
-                    e.preventDefault();
+                link.addEventListener("click", function (event) {
                     const href = this.getAttribute("href");
+
+                    closeMenu();
+
+                    if (
+                        event.ctrlKey ||
+                        event.metaKey ||
+                        event.shiftKey ||
+                        event.altKey ||
+                        event.button !== 0 ||
+                        this.target === "_blank"
+                    ) {
+                        return;
+                    }
+
+                    if (
+                        window.matchMedia(
+                            "(prefers-reduced-motion: reduce)"
+                        ).matches
+                    ) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
                     page.classList.remove("fade-in");
-                    page.classList.add("fade");
 
                     setTimeout(() => {
                         window.location.href = href;
-                    }, 500); // De tijd moet overeenkomen met de CSS-transitie
+                    }, 300);
                 });
             });
+        });
+
+        window.addEventListener("pageshow", function () {
+            document.getElementById("page").classList.add("fade-in");
         });
     </script>
 </body>

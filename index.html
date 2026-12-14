@@ -1,60 +1,522 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio van Raymond Lam met een overzicht van projecten en contactinformatie.">
+
+    <meta name="description"
+          content="Portfolio van Raymond Lam, Creative Technologist en developer. Bekijk mijn vaardigheden, projecten en contactinformatie.">
+
+    <meta name="theme-color" content="#0b1120">
+
     <link rel="stylesheet" href="css/style.css">
-    <title>Raymond Lam Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Raymond Lam | Portfolio</title>
 </head>
+
 <body>
     <div id="page" class="fade">
+
+        <!-- Header -->
         <header>
-            <h1>Raymond Lam Portfolio</h1>
-            <nav>
+            <a href="index.html" class="logo">
+                <img
+                    class="profile-icon"
+                    src="img/Raymond.png"
+                    alt="Raymond Lam"
+                >
+                <h1>Raymond Lam</h1>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Navigatiemenu openen"
+                aria-controls="navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav id="navigation">
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="introductie.html">Introductie</a></li>
-                    <li><a href="projecten.html">Projecten</a></li>
+                    <li>
+                        <a href="index.html" class="active"
+                           aria-current="page">About me</a>
+                    </li>
+                    <li>
+                        <a href="skills.html">Skills</a>
+                    </li>
+                    <li>
+                        <a href="projects.html">Projects</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
                 </ul>
             </nav>
+
+            <div class="social-icons">
+                <a
+                    href="https://github.com/RaymondLam18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
         </header>
-        
+
         <main>
-            <section class="card">
-                <h2>Raymond Lam</h2>
-                <img class="profile-picture" src="img/92299f55-ccaa-4a2d-b766-68717bdc9666-removebg-preview.png" alt="Raymond Lam">
-                
-                <section class="contact">
-                    <p>Contact me on <a href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0">LinkedIn</a></p>
-                    <p>Email: <a href="mailto:raymond_kin_long@hotmail.com">raymond_kin_long@hotmail.com</a></p>
-                </section>
+
+            <!-- Hero section -->
+            <section class="hero">
+                <div class="hero-container">
+
+                    <div class="hero-content">
+                        <span class="eyebrow">
+                            Creative Technologist & Developer
+                        </span>
+
+                        <h2>
+                            Hey, ik ben <span>Raymond.</span> 👋
+                        </h2>
+
+                        <h3>
+                            Van ideeën naar digitale oplossingen.
+                        </h3>
+
+                        <p>
+                            Ik ben een student Creative Media & Game
+                            Technologies aan Hogeschool Rotterdam.
+                            Met een passie voor programmeren ontwikkel
+                            ik graag digitale producten waarin
+                            technologie en creativiteit samenkomen.
+                        </p>
+
+                        <div class="hero-buttons">
+                            <a href="projects.html"
+                               class="btn btn-primary">
+                                Bekijk mijn projecten
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                            <a href="#contact"
+                               class="btn btn-secondary">
+                                Neem contact op
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-profile">
+                        <img
+                            src="img/Raymond.png"
+                            alt="Foto van Raymond Lam"
+                        >
+                    </div>
+
+                </div>
             </section>
+
+            <!-- About me -->
+            <section class="home-section" id="about">
+                <div class="section-container">
+
+                    <div class="section-heading">
+                        <span class="eyebrow">About me</span>
+                        <h2>Over mij</h2>
+                        <p>Wie ben ik en wat doe ik graag?</p>
+                    </div>
+
+                    <div class="about-text">
+                        <p>
+                            Ik ben Raymond Lam en studeer Creative
+                            Media & Game Technologies aan Hogeschool
+                            Rotterdam. Ik heb een grote interesse
+                            in programmeren en het ontwikkelen van
+                            interactieve digitale producten.
+                        </p>
+
+                        <p>
+                            Tijdens mijn opleiding heb ik ervaring
+                            opgedaan met front-end development,
+                            back-end development, mobiele applicaties
+                            en verschillende creatieve technologieën.
+                            Ik vind het leuk om nieuwe technieken
+                            te ontdekken en mijn vaardigheden verder
+                            te ontwikkelen.
+                        </p>
+
+                        <p>
+                            Samenwerken, doorzetten en blijven leren
+                            zijn belangrijke waarden die ik in mijn
+                            projecten meebreng.
+                        </p>
+                    </div>
+
+                    <div class="about-grid">
+
+                        <article class="info-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <h3>Development</h3>
+                            <p>
+                                Front-end, back-end en het ontwikkelen
+                                van web- en mobiele applicaties.
+                            </p>
+                        </article>
+
+                        <article class="info-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <h3>Opleiding</h3>
+                            <p>
+                                Creative Media & Game Technologies
+                                aan Hogeschool Rotterdam.
+                            </p>
+                        </article>
+
+                        <article class="info-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h3>Creativiteit</h3>
+                            <p>
+                                Technologie combineren met design,
+                                muziek en interactieve ervaringen.
+                            </p>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technologies -->
+            <section class="home-section section-alternate">
+                <div class="section-container">
+
+                    <div class="section-heading">
+                        <span class="eyebrow">Technologies</span>
+                        <h2>Waar ik mee werk</h2>
+                        <p>
+                            Een aantal technologieën waarmee ik
+                            ervaring heb opgedaan.
+                        </p>
+                    </div>
+
+                    <div class="tech-grid">
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-html5"></i>
+                            <span>HTML</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-css3-alt"></i>
+                            <span>CSS</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-react"></i>
+                            <span>React</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-vuejs"></i>
+                            <span>Vue.js</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-laravel"></i>
+                            <span>Laravel</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="fa-brands fa-unity"></i>
+                            <span>Unity</span>
+                        </div>
+
+                    </div>
+
+                    <div class="section-action">
+                        <a href="skills.html"
+                           class="btn btn-secondary">
+                            Bekijk al mijn vaardigheden
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Hobbies -->
+            <section class="home-section">
+                <div class="section-container">
+
+                    <div class="section-heading">
+                        <span class="eyebrow">Personal interests</span>
+                        <h2>Mijn hobby's</h2>
+                        <p>Wat ik graag doe in mijn vrije tijd.</p>
+                    </div>
+
+                    <div class="hobby-grid">
+
+                        <article class="hobby-card">
+                            <i class="fa-solid fa-music"></i>
+                            <h3>Piano spelen</h3>
+                            <p>
+                                Muziek spelen en nieuwe nummers leren.
+                            </p>
+                        </article>
+
+                        <article class="hobby-card">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <h3>Gamen</h3>
+                            <p>
+                                Verschillende games en interactieve
+                                werelden ontdekken.
+                            </p>
+                        </article>
+
+                        <article class="hobby-card">
+                            <i class="fa-solid fa-basketball"></i>
+                            <h3>Basketballen</h3>
+                            <p>
+                                Sportief bezig zijn en samenwerken.
+                            </p>
+                        </article>
+
+                        <article class="hobby-card">
+                            <i class="fa-solid fa-robot"></i>
+                            <h3>Gunpla bouwen</h3>
+                            <p>
+                                Modelbouw, creativiteit en oog
+                                voor detail.
+                            </p>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section class="home-section contact-section" id="contact">
+                <div class="section-container">
+
+                    <div class="contact-card">
+
+                        <span class="availability">
+                            <span class="status-dot"></span>
+                            Beschikbaar voor een afstudeerstage
+                        </span>
+
+                        <h2>Samen iets moois ontwikkelen?</h2>
+
+                        <p>
+                            Vanaf februari 2027 ben ik op zoek naar
+                            een afstudeerstage waarin ik mijn
+                            programmeervaardigheden verder kan
+                            ontwikkelen en kan bijdragen aan
+                            interessante digitale oplossingen.
+                        </p>
+
+                        <div class="contact-buttons">
+
+                            <a
+                                href="mailto:raymond_kin_long@hotmail.com"
+                                class="btn btn-primary"
+                            >
+                                <i class="fa-solid fa-envelope"></i>
+                                Stuur een e-mail
+                            </a>
+
+                            <a
+                                href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                                class="btn btn-secondary"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <i class="fa-brands fa-linkedin"></i>
+                                LinkedIn
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
         </main>
-        
+
+        <!-- Footer -->
         <footer>
-            <p>&copy; Raymond Lam 2022 - 2025</p>
+            <div class="footer-container">
+
+                <p>
+                    &copy; 2022 - <span id="current-year">2026</span>
+                    Raymond Lam
+                </p>
+
+                <div class="footer-socials">
+                    <a
+                        href="https://github.com/RaymondLam18"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="mailto:raymond_kin_long@hotmail.com"
+                        aria-label="E-mail"
+                    >
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+
+            </div>
         </footer>
+
     </div>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             const page = document.getElementById("page");
+            const menuToggle = document.getElementById("menu-toggle");
+            const navigation = document.getElementById("navigation");
+            const currentYear = document.getElementById("current-year");
+
+            // Fade-in animation
             page.classList.add("fade-in");
-            
+
+            // Automatically update footer year
+            currentYear.textContent = new Date().getFullYear();
+
+            // Mobile navigation
+            function closeMenu() {
+                navigation.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Navigatiemenu openen"
+                );
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars"></i>';
+            }
+
+            menuToggle.addEventListener("click", function () {
+                const isOpen = navigation.classList.toggle("open");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+                menuToggle.setAttribute(
+                    "aria-label",
+                    isOpen
+                        ? "Navigatiemenu sluiten"
+                        : "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fa-solid fa-xmark"></i>'
+                    : '<i class="fa-solid fa-bars"></i>';
+            });
+
+            // Close menu with Escape
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape") {
+                    closeMenu();
+                }
+            });
+
+            // Navigation transitions
             const links = document.querySelectorAll("nav a");
+
             links.forEach(link => {
-                link.addEventListener("click", function(e) {
-                    e.preventDefault();
+                link.addEventListener("click", function (event) {
                     const href = this.getAttribute("href");
+
+                    closeMenu();
+
+                    // Allow opening links in a new tab
+                    if (
+                        event.ctrlKey ||
+                        event.metaKey ||
+                        event.shiftKey ||
+                        event.altKey
+                    ) {
+                        return;
+                    }
+
+                    // Do not fade when navigating within the page
+                    if (!href || href.startsWith("#")) {
+                        return;
+                    }
+
+                    // Respect reduced-motion settings
+                    if (
+                        window.matchMedia(
+                            "(prefers-reduced-motion: reduce)"
+                        ).matches
+                    ) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
                     page.classList.remove("fade-in");
-                    page.classList.add("fade");
 
                     setTimeout(() => {
                         window.location.href = href;
-                    }, 500); // De tijd moet overeenkomen met de CSS-transitie
+                    }, 300);
                 });
             });
+        });
+
+        // Restore visibility when using browser back button
+        window.addEventListener("pageshow", function () {
+            document.getElementById("page").classList.add("fade-in");
         });
     </script>
 </body>

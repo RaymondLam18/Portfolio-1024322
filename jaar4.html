@@ -1,49 +1,527 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Bekijk de minorprojecten en afstudeerontwikkeling van Raymond Lam tijdens zijn vierde studiejaar Creative Media & Game Technologies.">
+
+    <meta name="theme-color" content="#0b1120">
+
     <link rel="stylesheet" href="css/style.css">
-    <title>Mijn Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Raymond Lam | Projecten Jaar 4</title>
 </head>
+
 <body>
-    <section id="header">
-        <h1>Portfolio</h1>
-    </section>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="introductie.html">Introductie</a>
-        <a href="projecten.html">Projecten</a>
-    </nav>
-    <section class="card">
-        <section>
-            <section id="jaren">
-                <h2>Projecten</h2>
-                    
-                        <!-- <nav>
-                            <a href="Project1/CLE1.html">CLE1</a>
-                        </nav>
-                        <nav>
-                            <a href="Project1/CLE2.html">CLE2</a>
-                        </nav>
-                        <nav>
-                            <a href="Project1/CLE3.html">CLE3</a>
-                        </nav>
-                        <nav>
-                            <a href="Project1/CLE4.html">CLE4</a>
-                        </na> -->
-        </section>
-    </section>
-        <section class="contact">
-            <a href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0">Linkedin</a>
-            <br>
-            <a href="">raymond_kin_long@hotmail.com</a>
-        </section>
-            <footer>
-                <span> &copy; Copyright Raymond 2022</span>
-            </footer>
-        </section>
-    </section>
+    <div id="page" class="fade">
+
+        <!-- Header -->
+        <header>
+            <a href="index.html" class="logo">
+                <img
+                    class="profile-icon"
+                    src="img/Raymond.png"
+                    alt="Raymond Lam"
+                >
+                <h1>Raymond Lam</h1>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Navigatiemenu openen"
+                aria-controls="navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav id="navigation">
+                <ul>
+                    <li>
+                        <a href="index.html">About me</a>
+                    </li>
+                    <li>
+                        <a href="skills.html">Skills</a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="active">
+                            Projects
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="social-icons">
+
+                <a
+                    href="https://github.com/RaymondLam18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+            </div>
+        </header>
+
+        <main>
+
+            <!-- Back to projects -->
+            <div class="section-container archive-top">
+
+                <a href="projects.html" class="archive-back">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Alle projecten
+                </a>
+
+            </div>
+
+            <!-- Page introduction -->
+            <section class="page-hero archive-hero">
+                <div class="section-container">
+
+                    <span class="eyebrow">
+                        Project archive · Final year
+                    </span>
+
+                    <h2>Projecten – <span>Jaar 4</span></h2>
+
+                    <p>
+                        Tijdens mijn vierde studiejaar Creative Media
+                        & Game Technologies richt ik mij op het
+                        combineren van programmeren, user experience
+                        en creatieve technologie. Ik volg de minor
+                        UX Experience & Design en bereid mij voor
+                        op mijn afstudeerstage.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- Year navigation -->
+            <section class="archive-navigation">
+                <div class="section-container">
+
+                    <nav class="year-tabs"
+                         aria-label="Studiejaren">
+
+                        <a href="jaar1.html"
+                           class="year-tab">
+                            Jaar 1
+                        </a>
+
+                        <a href="jaar2.html"
+                           class="year-tab">
+                            Jaar 2
+                        </a>
+
+                        <a href="jaar3.html"
+                           class="year-tab">
+                            Jaar 3
+                        </a>
+
+                        <a href="jaar4.html"
+                           class="year-tab active"
+                           aria-current="page">
+                            Jaar 4
+                        </a>
+
+                    </nav>
+
+                </div>
+            </section>
+
+            <!-- Project overview -->
+            <section class="home-section archive-section">
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <span class="eyebrow">
+                            Specialization & Graduation
+                        </span>
+
+                        <h2>Mijn projecten</h2>
+
+                        <p>
+                            Een overzicht van mijn minorprojecten
+                            en mijn ontwikkeling richting het
+                            afstuderen.
+                        </p>
+
+                    </div>
+
+                    <div class="archive-grid">
+
+                        <!-- Minor -->
+                        <a href=""
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-palette"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Minor · Creative Technologist
+                                    </span>
+
+                                    <h3>UX Experience & Design</h3>
+                                </div>
+
+                            </div>
+
+                            <div class="project-status status-ongoing">
+                                <i class="fa-solid fa-circle"></i>
+                                Momenteel bezig
+                            </div>
+
+                            <p class="archive-card-description">
+                                Tijdens mijn minor UX Experience &
+                                Design ontwikkel ik mij verder als
+                                Creative Technologist. Ik combineer
+                                programmeren, ontwerpen en onderzoeken
+                                om interactieve en gebruiksvriendelijke
+                                digitale producten te ontwikkelen.
+                            </p>
+
+                            <p class="archive-card-description">
+                                Binnen UXD Studio werk ik samen met
+                                mijn team aan een digitale oplossing
+                                voor Infradock, gericht op het
+                                verbeteren van de informatieoverdracht
+                                tussen aannemers en werknemers.
+                            </p>
+
+                            <p class="archive-card-description">
+                                Binnen Playground experimenteer ik
+                                met verschillende ontwerpdisciplines
+                                en onderzoek ik hoe ik mensen kan
+                                raken door middel van interactieve
+                                muzikale ontwerpen.
+                            </p>
+
+                            <div class="archive-project-list">
+
+                                <h4>Onderdelen van mijn minor</h4>
+
+                                <ul>
+                                    <li>
+                                        <i class="fa-solid fa-folder-open"></i>
+                                        UXD Studio – Infradock
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-solid fa-folder-open"></i>
+                                        Playground I – Experimenten
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-solid fa-folder-open"></i>
+                                        Playground II – Anime Sound Museum
+                                    </li>
+                                </ul>
+
+                            </div>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Framer</span>
+                                <span class="skill-tag">Unity</span>
+                                <span class="skill-tag">C#</span>
+                                <span class="skill-tag">GarageBand</span>
+                                <span class="skill-tag">Circuit Playground</span>
+                                <span class="skill-tag">UX Design</span>
+                                <span class="skill-tag">Prototyping</span>
+                                <span class="skill-tag">3D Design</span>
+                                <span class="skill-tag">Sound Design</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk minorprojecten</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- Graduation internship -->
+                        <a href=""
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Afstuderen
+                                    </span>
+
+                                    <h3>Afstudeerstage</h3>
+                                </div>
+
+                            </div>
+
+                            <div class="project-status status-planned">
+                                <i class="fa-regular fa-clock"></i>
+                                Gepland · Februari 2027
+                            </div>
+
+                            <p class="archive-card-description">
+                                Tijdens mijn afstudeerstage wil ik
+                                mijn programmeervaardigheden verder
+                                ontwikkelen en mijn kennis toepassen
+                                binnen een professionele werkomgeving.
+                            </p>
+
+                            <p class="archive-card-description">
+                                Ik wil zelfstandig werken aan een
+                                praktijkgerichte opdracht waarbij
+                                ik onderzoek, ontwerp en softwareontwikkeling
+                                combineer om een digitaal product
+                                te realiseren.
+                            </p>
+
+                            <p class="archive-card-description">
+                                Ik sta open voor nieuwe technologieën
+                                en wil mij verder ontwikkelen als
+                                veelzijdige softwareontwikkelaar.
+                            </p>
+
+                            <div class="archive-project-list">
+
+                                <h4>Mijn ontwikkeldoelen</h4>
+
+                                <ul>
+                                    <li>
+                                        <i class="fa-solid fa-code"></i>
+                                        Programmeervaardigheden uitbreiden
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                        Nieuwe technologieën leren
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-solid fa-laptop-code"></i>
+                                        Een praktijkgericht product ontwikkelen
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-solid fa-briefcase"></i>
+                                        Professionele werkervaring opdoen
+                                    </li>
+                                </ul>
+
+                            </div>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Software Development</span>
+                                <span class="skill-tag">Web Development</span>
+                                <span class="skill-tag">Research</span>
+                                <span class="skill-tag">Problem Solving</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Meer informatie</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <!-- Previous year / All projects -->
+                    <div class="archive-pagination">
+
+                        <a href="jaar3.html"
+                           class="btn btn-secondary">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Vorig studiejaar
+
+                        </a>
+
+                        <a href="projects.html"
+                           class="btn btn-primary">
+
+                            Alle projecten
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-container">
+
+                <p>
+                    &copy; 2022 -
+                    <span id="current-year">2026</span>
+                    Raymond Lam
+                </p>
+
+                <div class="footer-socials">
+
+                    <a
+                        href="https://github.com/RaymondLam18"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="mailto:raymond_kin_long@hotmail.com"
+                        aria-label="E-mail"
+                    >
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const page = document.getElementById("page");
+            const menuToggle = document.getElementById("menu-toggle");
+            const navigation = document.getElementById("navigation");
+            const currentYear = document.getElementById("current-year");
+
+            page.classList.add("fade-in");
+
+            currentYear.textContent = new Date().getFullYear();
+
+            function closeMenu() {
+                navigation.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars"></i>';
+            }
+
+            menuToggle.addEventListener("click", function () {
+                const isOpen = navigation.classList.toggle("open");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    isOpen
+                        ? "Navigatiemenu sluiten"
+                        : "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fa-solid fa-xmark"></i>'
+                    : '<i class="fa-solid fa-bars"></i>';
+            });
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape") {
+                    closeMenu();
+                }
+            });
+
+            const links = document.querySelectorAll(
+                'a[href$=".html"], a[href*=".html#"]'
+            );
+
+            links.forEach(link => {
+                link.addEventListener("click", function (event) {
+                    const href = this.getAttribute("href");
+
+                    closeMenu();
+
+                    if (
+                        event.ctrlKey ||
+                        event.metaKey ||
+                        event.shiftKey ||
+                        event.altKey ||
+                        event.button !== 0 ||
+                        this.target === "_blank"
+                    ) {
+                        return;
+                    }
+
+                    if (
+                        window.matchMedia(
+                            "(prefers-reduced-motion: reduce)"
+                        ).matches
+                    ) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
+                    page.classList.remove("fade-in");
+
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 300);
+                });
+            });
+        });
+
+        window.addEventListener("pageshow", function () {
+            document.getElementById("page").classList.add("fade-in");
+        });
+    </script>
 </body>
 </html>

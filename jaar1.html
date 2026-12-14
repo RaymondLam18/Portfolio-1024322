@@ -1,71 +1,484 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Raymond Lam jaar 1 projecen. Bekijk CLE1, CLE2, CLE3, and CLE4 projecten.">
+
+    <meta name="description"
+          content="Bekijk de projecten die Raymond Lam tijdens zijn eerste studiejaar Creative Media & Game Technologies heeft ontwikkeld.">
+
+    <meta name="theme-color" content="#0b1120">
+
     <link rel="stylesheet" href="css/style.css">
-    <title>Raymond Lam - Jaar 1 Projecten</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Raymond Lam | Projecten Jaar 1</title>
 </head>
+
 <body>
     <div id="page" class="fade">
+
+        <!-- Header -->
         <header>
-            <h1>Projecten Jaar 1</h1>
-            <nav>
+            <a href="index.html" class="logo">
+                <img
+                    class="profile-icon"
+                    src="img/Raymond.png"
+                    alt="Raymond Lam"
+                >
+                <h1>Raymond Lam</h1>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Navigatiemenu openen"
+                aria-controls="navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav id="navigation">
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="introductie.html">Introductie</a></li>
-                    <li><a href="projecten.html">Projecten</a></li>
+                    <li>
+                        <a href="index.html">About me</a>
+                    </li>
+                    <li>
+                        <a href="skills.html">Skills</a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="active">
+                            Projects
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#contact">Contact</a>
+                    </li>
                 </ul>
             </nav>
+
+            <div class="social-icons">
+                <a
+                    href="https://github.com/RaymondLam18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
         </header>
 
         <main>
-            <section class="card">
-                <h2>Projecten in Jaar 1</h2>
-                <p>Hieronder vind je de belangrijkste projecten die ik heb uitgevoerd in het eerste jaar van mijn studie.</p>
 
-                <section id="projects">
-                    <ul>
-                        <li><a href="Project1/CLE1.html">CLE1 - Projectdetails</a></li>
-                        <li><a href="Project1/CLE2.html">CLE2 - Projectdetails</a></li>
-                        <li><a href="Project1/CLE3.html">CLE3 - Projectdetails</a></li>
-                        <li><a href="Project1/CLE4.html">CLE4 - Projectdetails</a></li>
-                    </ul>
-                </section>
+            <!-- Back to projects -->
+            <div class="section-container archive-top">
+
+                <a href="projects.html" class="archive-back">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Alle projecten
+                </a>
+
+            </div>
+
+            <!-- Page introduction -->
+            <section class="page-hero archive-hero">
+                <div class="section-container">
+
+                    <span class="eyebrow">
+                        Project archive · 2022 - 2023
+                    </span>
+
+                    <h2>Projecten – <span>Jaar 1</span></h2>
+
+                    <p>
+                        Tijdens mijn eerste studiejaar Creative Media
+                        & Game Technologies heb ik kennisgemaakt met
+                        programmeren, ontwerpen en het ontwikkelen
+                        van interactieve producten. Op deze pagina
+                        vind je een overzicht van mijn CLE-projecten.
+                    </p>
+
+                </div>
             </section>
 
-            <section class="contact">
-                <p>Neem contact met mij op via:</p>
-                <a href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0">LinkedIn</a>
-                <br>
-                <a href="mailto:raymond_kin_long@hotmail.com">raymond_kin_long@hotmail.com</a>
+            <!-- Year navigation -->
+            <section class="archive-navigation">
+                <div class="section-container">
+
+                    <nav class="year-tabs"
+                         aria-label="Studiejaren">
+
+                        <a href="jaar1.html"
+                           class="year-tab active"
+                           aria-current="page">
+                            Jaar 1
+                        </a>
+
+                        <a href="jaar2.html"
+                           class="year-tab">
+                            Jaar 2
+                        </a>
+
+                        <a href="jaar3.html"
+                           class="year-tab">
+                            Jaar 3
+                        </a>
+
+                        <a href="jaar4.html"
+                           class="year-tab">
+                            Jaar 4
+                        </a>
+
+                    </nav>
+
+                </div>
             </section>
+
+            <!-- Project overview -->
+            <section class="home-section archive-section">
+                <div class="section-container">
+
+                    <div class="section-heading">
+                        <span class="eyebrow">Study projects</span>
+                        <h2>Mijn CLE-projecten</h2>
+                        <p>
+                            Selecteer een project om meer
+                            informatie te bekijken.
+                        </p>
+                    </div>
+
+                    <div class="archive-grid">
+
+                        <!-- CLE 1 -->
+                        <a href="cle1.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-paw"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Project 01
+                                    </span>
+
+                                    <h3>CLE 1 – Automatische voerautomaat</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een interactief fysiek product waarmee huisdieren automatisch gevoerd kunnen worden wanneer hun eigenaar niet thuis is.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Physical Computing</span>
+                                <span class="skill-tag">Prototyping</span>
+                                <span class="skill-tag">Teamwork</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- CLE 2 -->
+                        <a href="cle2.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-utensils"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Project 02
+                                    </span>
+
+                                    <h3>CLE 2 – Reserveringssysteem voor een restaurant</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een online reserveringssysteem waarmee restaurantbezoekers eenvoudig een tafel kunnen reserveren via een bestaande website.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Web Development</span>
+                                <span class="skill-tag">Programming</span>
+                                <span class="skill-tag">UI Design</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- CLE 3 -->
+                        <a href="cle3.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Project 03
+                                    </span>
+
+                                    <h3>CLE 3 – Webservice voor senioren</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een gebruiksvriendelijke webservice waarmee senioren activiteiten en leuke uitjes kunnen ontdekken.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Web Development</span>
+                                <span class="skill-tag">UX Design</span>
+                                <span class="skill-tag">Teamwork</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                        <!-- CLE 4 -->
+                        <a href="cle4.html"
+                           class="archive-card">
+
+                            <div class="archive-card-header">
+
+                                <div class="year-icon">
+                                    <i class="fa-solid fa-gamepad"></i>
+                                </div>
+
+                                <div>
+                                    <span class="project-category">
+                                        Project 04
+                                    </span>
+
+                                    <h3>CLE 4 – Competitieve platformgame</h3>
+                                </div>
+
+                            </div>
+
+                            <p class="archive-card-description">
+                                Een competitieve platformgame voor de Schiecentrale waarin spelers platforms beklimmen en proberen de hoogste score te behalen.
+                            </p>
+
+                            <div class="skill-tags">
+                                <span class="skill-tag">Game Development</span>
+                                <span class="skill-tag">Game Design</span>
+                                <span class="skill-tag">Programming</span>
+                            </div>
+
+                            <div class="archive-card-footer">
+                                <span>Bekijk project</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <!-- Previous / Next year -->
+                    <div class="archive-pagination">
+
+                        <a href="projects.html"
+                           class="btn btn-secondary">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Alle projecten
+
+                        </a>
+
+                        <a href="jaar2.html"
+                           class="btn btn-primary">
+
+                            Volgend studiejaar
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </section>
+
         </main>
 
+        <!-- Footer -->
         <footer>
-            <p>&copy; Raymond Lam 2022 - 2025</p>
+            <div class="footer-container">
+
+                <p>
+                    &copy; 2022 -
+                    <span id="current-year">2026</span>
+                    Raymond Lam
+                </p>
+
+                <div class="footer-socials">
+
+                    <a
+                        href="https://github.com/RaymondLam18"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/raymond-lam-73ba8b2a0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="mailto:raymond_kin_long@hotmail.com"
+                        aria-label="E-mail"
+                    >
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+            </div>
         </footer>
+
     </div>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             const page = document.getElementById("page");
+            const menuToggle = document.getElementById("menu-toggle");
+            const navigation = document.getElementById("navigation");
+            const currentYear = document.getElementById("current-year");
+
             page.classList.add("fade-in");
-            
-            const links = document.querySelectorAll("nav a");
+
+            currentYear.textContent = new Date().getFullYear();
+
+            function closeMenu() {
+                navigation.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars"></i>';
+            }
+
+            menuToggle.addEventListener("click", function () {
+                const isOpen = navigation.classList.toggle("open");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    isOpen
+                        ? "Navigatiemenu sluiten"
+                        : "Navigatiemenu openen"
+                );
+
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fa-solid fa-xmark"></i>'
+                    : '<i class="fa-solid fa-bars"></i>';
+            });
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape") {
+                    closeMenu();
+                }
+            });
+
+            const links = document.querySelectorAll(
+                'a[href$=".html"], a[href*=".html#"]'
+            );
+
             links.forEach(link => {
-                link.addEventListener("click", function(e) {
-                    e.preventDefault();
+                link.addEventListener("click", function (event) {
                     const href = this.getAttribute("href");
+
+                    closeMenu();
+
+                    if (
+                        event.ctrlKey ||
+                        event.metaKey ||
+                        event.shiftKey ||
+                        event.altKey ||
+                        event.button !== 0 ||
+                        this.target === "_blank"
+                    ) {
+                        return;
+                    }
+
+                    if (
+                        window.matchMedia(
+                            "(prefers-reduced-motion: reduce)"
+                        ).matches
+                    ) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
                     page.classList.remove("fade-in");
-                    page.classList.add("fade");
 
                     setTimeout(() => {
                         window.location.href = href;
-                    }, 500); // De tijd moet overeenkomen met de CSS-transitie
+                    }, 300);
                 });
             });
+        });
+
+        window.addEventListener("pageshow", function () {
+            document.getElementById("page").classList.add("fade-in");
         });
     </script>
 </body>
